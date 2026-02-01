@@ -1,0 +1,75 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+  margin-bottom: 0.75rem;
+}
+
+.message-system {
+  align-self: center;
+  max-width: 100%;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+}
+
+.message-system .message-content {
+  font-size: 0.85rem;
+  color: #888;
+  font-style: italic;
+}
+
+.message-system .message-time {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-left: 0.5rem;
+}
+
+.message-own {
+  align-self: flex-end;
+}
+
+.message-other {
+  align-self: flex-start;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+  padding: 0 0.5rem;
+}
+
+.message-sender {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.message-time {
+  font-size: 0.7rem;
+  color: #999;
+}
+
+.message-bubble {
+  padding: 0.75rem 1rem;
+  border-radius: 18px;
+  word-wrap: break-word;
+}
+
+.message-own .message-bubble {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message-other .message-bubble {
+  background: #f0f0f0;
+  color: #333;
+  border-bottom-left-radius: 4px;
+}
+
+.message-content {
+  line-height: 1.4;
+}

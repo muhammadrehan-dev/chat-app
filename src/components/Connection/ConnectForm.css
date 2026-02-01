@@ -1,0 +1,56 @@
+.connect-form-container {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.connect-form-container h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.connect-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.connect-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease;
+}
+
+.connect-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.connect-input:disabled {
+  background: #f5f5f5;
+}
+
+.btn-connect {
+  background: #48bb78;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-connect:hover:not(:disabled) {
+  background: #38a169;
+}
+
+.btn-connect:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
